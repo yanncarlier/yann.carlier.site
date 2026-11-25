@@ -4,7 +4,7 @@
 
 ## Senior Platform Engineer - [LinkedIn](https://www.linkedin.com/in/yanncarlier) - [GitHub](https://github.com/yanncarlier/)  
 
-Platform engineer and architect with a background in data centers, cloud infrastructure, and cybersecurity. Previously founder, CTO, and Head of DevOps, and still hands-on with system design. I build resilient, secure platforms for fintech and trading environments, with experience across Europe, APAC, and the Middle East.
+I design, build, and run the infrastructure behind fintech and enterprise platforms, from data center to cloud to security. I've been a founder, CTO, and Head of DevOps, so I weigh reliability in terms of both engineering trade-offs and business risk, and I'm still hands-on. I've delivered across Europe, APAC, and the Middle East.
 
 ## Core skills
 ------
