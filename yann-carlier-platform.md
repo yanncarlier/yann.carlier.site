@@ -2,7 +2,7 @@
 
 
 
-## Senior Platform Engineer - [LinkedIn](https://www.linkedin.com/in/yanncarlier) - [GitHub](https://github.com/yanncarlier/)  
+## **Principal Platform & Infrastructure Engineer** - [LinkedIn](https://www.linkedin.com/in/yanncarlier) - [GitHub](https://github.com/yanncarlier/)  
 
 I design, build, and run the infrastructure behind fintech and enterprise platforms, from data center to cloud to security. I've been a founder, CTO, and Head of DevOps, so I weigh reliability in terms of both engineering trade-offs and business risk, and I'm still hands-on. I've delivered across Europe, APAC, and the Middle East.
 
@@ -11,7 +11,7 @@ I design, build, and run the infrastructure behind fintech and enterprise platfo
 - **Cloud & platforms:** AWS, GCP, Azure, Kubernetes, Docker, VMware, KVM, Proxmox
 - **Infrastructure as code:** Terraform, Ansible, SaltStack, GitOps
 - **Delivery:** GitHub Actions, GitLab, Jenkins, CI/CD, DevSecOps
-- **Reliability:** Linux, Unix, MS, Prometheus, Grafana, ELK, HA, DR/BCM
+- **Reliability:** Linux, Unix, Microsoft, Prometheus, Grafana, ELK, HA, DR/BCM
 - **Data & services:** PostgreSQL, MySQL, Redis, Nginx, Apache, Cloudflare
 - **Automation:** Python, Bash, TypeScript/Node.js, Rust
 
@@ -38,7 +38,7 @@ I design, build, and run the infrastructure behind fintech and enterprise platfo
 ### CTO | Boost Rocket Ltd | Sep 2018 - Aug 2019 | Hong Kong | On-site
 
 - Helped build the company's hardware, software and engineering processes from the ground up.
-- Planned and deployed Iac, CI/CD, DevSecOps and infrastructure for blockchain applications.
+- Planned and deployed IaC, CI/CD, DevSecOps and infrastructure for blockchain applications.
 - Recruited engineers and operations specialists; coached Agile delivery and security awareness.
 
 ### Head of DevOps | Diginex | Feb 2018 - Jul 2018 | Hong Kong | On-site
